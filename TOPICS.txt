@@ -1,0 +1,16 @@
+tarkov-spt
+tarkov-spt-windows
+tarkov-spt-offline
+tarkov-spt-tool
+spt
+tarkov
+hideout-planner
+crafting
+progression
+tarkov-spt-build-planner
+tarkov-spt-scenario-planner
+tarkov-spt-stats-calculator
+tarkov-spt-hideout-planner
+tarkov-spt-hideout-planner-windows
+spt-hideout-planner
+tarkov-spt-upgrade-tree

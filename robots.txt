@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fountainjusticepower.github.io/tarkov-spt-hideout-planner/sitemap.xml
